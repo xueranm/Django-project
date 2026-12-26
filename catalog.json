@@ -1,0 +1,26 @@
+[
+  {
+    "model": "movies.movie",
+    "pk": 1,
+    "fields": {
+      "title": "Moon Harbor",
+      "year": 2000
+    }
+  },
+  {
+    "model": "movies.movie",
+    "pk": 2,
+    "fields": {
+      "title": "Moon Road",
+      "year": 2010
+    }
+  },
+  {
+    "model": "movies.movie",
+    "pk": 3,
+    "fields": {
+      "title": "River Song",
+      "year": 2020
+    }
+  }
+]
